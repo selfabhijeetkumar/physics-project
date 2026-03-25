@@ -1,0 +1,218 @@
+/* ============ HELP PAGE ============ */
+
+.help-page {
+    padding-top: 84px;
+    padding-bottom: var(--space-3xl);
+}
+
+.help-header {
+    margin-bottom: var(--space-2xl);
+}
+
+.help-sub-title {
+    font-size: 1.3rem;
+    font-weight: 600;
+    margin-bottom: var(--space-lg);
+}
+
+/* Guides */
+.help-guides {
+    margin-bottom: var(--space-2xl);
+}
+
+.guides-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+    gap: var(--space-md);
+}
+
+.guide-card {
+    padding: var(--space-xl);
+    text-align: center;
+}
+
+.guide-icon {
+    font-size: 2rem;
+    display: block;
+    margin-bottom: var(--space-md);
+}
+
+.guide-title {
+    font-size: 1rem;
+    font-weight: 600;
+    margin-bottom: var(--space-sm);
+}
+
+.guide-desc {
+    font-size: 0.85rem;
+    color: var(--text-secondary);
+    line-height: 1.6;
+}
+
+/* FAQ */
+.help-faq {
+    margin-bottom: var(--space-2xl);
+}
+
+.faq-list {
+    display: flex;
+    flex-direction: column;
+    gap: var(--space-sm);
+}
+
+.faq-item {
+    padding: 0;
+    overflow: hidden;
+}
+
+.faq-question {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    width: 100%;
+    padding: var(--space-lg);
+    text-align: left;
+    font-size: 0.95rem;
+    font-weight: 500;
+    transition: all var(--transition-fast);
+}
+
+.faq-question:hover {
+    color: var(--text-accent);
+}
+
+.faq-toggle {
+    font-size: 1.3rem;
+    font-weight: 300;
+    color: var(--text-accent);
+    flex-shrink: 0;
+    width: 28px;
+    height: 28px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 50%;
+    background: rgba(99, 102, 241, 0.1);
+    transition: all var(--transition-fast);
+}
+
+.faq-item.open .faq-toggle {
+    background: var(--primary-500);
+    color: white;
+}
+
+.faq-answer {
+    padding: 0 var(--space-lg) var(--space-lg);
+}
+
+.faq-answer p {
+    font-size: 0.9rem;
+    color: var(--text-secondary);
+    line-height: 1.7;
+    padding-top: var(--space-sm);
+    border-top: 1px solid var(--border-subtle);
+}
+
+/* Contact */
+.help-contact {
+    margin-bottom: var(--space-2xl);
+}
+
+.contact-card {
+    padding: var(--space-2xl);
+    text-align: center;
+    background: linear-gradient(135deg, rgba(99, 102, 241, 0.1), rgba(6, 182, 212, 0.06)) !important;
+}
+
+.contact-icon {
+    font-size: 3rem;
+    margin-bottom: var(--space-md);
+}
+
+.contact-title {
+    font-size: 1.5rem;
+    font-weight: 700;
+    margin-bottom: var(--space-sm);
+}
+
+.contact-desc {
+    color: var(--text-secondary);
+    font-size: 0.95rem;
+    margin-bottom: var(--space-xl);
+    max-width: 500px;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+.contact-options {
+    display: flex;
+    gap: var(--space-xl);
+    justify-content: center;
+    flex-wrap: wrap;
+}
+
+.contact-option {
+    display: flex;
+    align-items: center;
+    gap: var(--space-md);
+    padding: var(--space-lg);
+    background: var(--bg-glass);
+    border: 1px solid var(--border-subtle);
+    border-radius: var(--radius-md);
+    min-width: 260px;
+    text-align: left;
+}
+
+.co-icon {
+    font-size: 1.5rem;
+}
+
+.contact-option strong {
+    display: block;
+    font-size: 0.9rem;
+    margin-bottom: 2px;
+}
+
+.contact-option p {
+    font-size: 0.8rem;
+    color: var(--text-muted);
+}
+
+/* Shortcuts */
+.help-shortcuts {
+    margin-bottom: var(--space-2xl);
+}
+
+.shortcuts-grid {
+    padding: var(--space-lg);
+}
+
+.shortcut-item {
+    display: flex;
+    align-items: center;
+    gap: var(--space-lg);
+    padding: 0.75rem 0;
+    border-bottom: 1px solid var(--border-subtle);
+}
+
+.shortcut-item:last-child {
+    border-bottom: none;
+}
+
+.sc-keys {
+    font-family: var(--font-display);
+    font-weight: 600;
+    font-size: 0.85rem;
+    color: var(--text-accent);
+    background: rgba(99, 102, 241, 0.1);
+    padding: 4px 12px;
+    border-radius: var(--radius-sm);
+    flex-shrink: 0;
+    min-width: 110px;
+    text-align: center;
+}
+
+.sc-desc {
+    font-size: 0.85rem;
+    color: var(--text-secondary);
+}
